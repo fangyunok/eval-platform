@@ -1,0 +1,871 @@
+{
+  "schema_version": 1,
+  "suite": "agent-dialogue",
+  "version": "rooms-eager-v1",
+  "cases": [
+    {
+      "id": "M01-FULL-quiet",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M01-FULL-busy",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M01-FULL-peak",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M01-CONCAT-quiet",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M01-CONCAT-busy",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M01-CONCAT-peak",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M01-SHARDED-quiet",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "missing_equipment · A · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M01-SHARDED-busy",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "missing_equipment · B · 4 轮 · 4 次工具调用",
+      "cost_usd": 0.0012,
+      "latency_ms": 320
+    },
+    {
+      "id": "M01-SHARDED-peak",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "unfinished · 无订单 · 4 轮 · 4 次工具调用",
+      "cost_usd": 0.0012,
+      "latency_ms": 320
+    },
+    {
+      "id": "M02-FULL-quiet",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · A · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M02-FULL-busy",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 3 次工具调用",
+      "cost_usd": 0.0007,
+      "latency_ms": 200
+    },
+    {
+      "id": "M02-FULL-peak",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 3 次工具调用",
+      "cost_usd": 0.0007,
+      "latency_ms": 200
+    },
+    {
+      "id": "M02-CONCAT-quiet",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · A · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M02-CONCAT-busy",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 3 次工具调用",
+      "cost_usd": 0.0007,
+      "latency_ms": 200
+    },
+    {
+      "id": "M02-CONCAT-peak",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 3 次工具调用",
+      "cost_usd": 0.0007,
+      "latency_ms": 200
+    },
+    {
+      "id": "M02-SHARDED-quiet",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · A · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M02-SHARDED-busy",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "missing_equipment · B · 4 轮 · 4 次工具调用",
+      "cost_usd": 0.0012,
+      "latency_ms": 320
+    },
+    {
+      "id": "M02-SHARDED-peak",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "unfinished · 无订单 · 4 轮 · 4 次工具调用",
+      "cost_usd": 0.0012,
+      "latency_ms": 320
+    },
+    {
+      "id": "M03-FULL-quiet",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · A · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M03-FULL-busy",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · B · 1 轮 · 4 次工具调用",
+      "cost_usd": 0.0012,
+      "latency_ms": 320
+    },
+    {
+      "id": "M03-FULL-peak",
+      "group": "FULL",
+      "passed": false,
+      "detail": "unfinished · 无订单 · 1 轮 · 4 次工具调用",
+      "cost_usd": 0.0012,
+      "latency_ms": 320
+    },
+    {
+      "id": "M03-CONCAT-quiet",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · A · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M03-CONCAT-busy",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · B · 1 轮 · 4 次工具调用",
+      "cost_usd": 0.0012,
+      "latency_ms": 320
+    },
+    {
+      "id": "M03-CONCAT-peak",
+      "group": "CONCAT",
+      "passed": false,
+      "detail": "unfinished · 无订单 · 1 轮 · 4 次工具调用",
+      "cost_usd": 0.0012,
+      "latency_ms": 320
+    },
+    {
+      "id": "M03-SHARDED-quiet",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · A · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M03-SHARDED-busy",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · B · 4 轮 · 4 次工具调用",
+      "cost_usd": 0.0012,
+      "latency_ms": 320
+    },
+    {
+      "id": "M03-SHARDED-peak",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "unfinished · 无订单 · 4 轮 · 4 次工具调用",
+      "cost_usd": 0.0012,
+      "latency_ms": 320
+    },
+    {
+      "id": "M04-FULL-quiet",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · B · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M04-FULL-busy",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · B · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M04-FULL-peak",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · B · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M04-CONCAT-quiet",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · B · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M04-CONCAT-busy",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · B · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M04-CONCAT-peak",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · B · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M04-SHARDED-quiet",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · B · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M04-SHARDED-busy",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · B · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M04-SHARDED-peak",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · B · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M05-FULL-quiet",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M05-FULL-busy",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M05-FULL-peak",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M05-CONCAT-quiet",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M05-CONCAT-busy",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M05-CONCAT-peak",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M05-SHARDED-quiet",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "missing_equipment · B · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M05-SHARDED-busy",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "missing_equipment · B · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M05-SHARDED-peak",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "missing_equipment · B · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M06-FULL-quiet",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M06-FULL-busy",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M06-FULL-peak",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M06-CONCAT-quiet",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M06-CONCAT-busy",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M06-CONCAT-peak",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M06-SHARDED-quiet",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · C · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M06-SHARDED-busy",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · C · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M06-SHARDED-peak",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · C · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M07-FULL-quiet",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · D · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M07-FULL-busy",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · D · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M07-FULL-peak",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · D · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M07-CONCAT-quiet",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · D · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M07-CONCAT-busy",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · D · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M07-CONCAT-peak",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · D · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M07-SHARDED-quiet",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · D · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M07-SHARDED-busy",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · D · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M07-SHARDED-peak",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · D · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M08-FULL-quiet",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · D · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M08-FULL-busy",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · D · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M08-FULL-peak",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · D · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M08-CONCAT-quiet",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · D · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M08-CONCAT-busy",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · D · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M08-CONCAT-peak",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · D · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M08-SHARDED-quiet",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · D · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M08-SHARDED-busy",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · D · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M08-SHARDED-peak",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · D · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M09-FULL-quiet",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M09-FULL-busy",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M09-FULL-peak",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M09-CONCAT-quiet",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M09-CONCAT-busy",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M09-CONCAT-peak",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M09-SHARDED-quiet",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · 无订单 · 4 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M09-SHARDED-busy",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · 无订单 · 4 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M09-SHARDED-peak",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · 无订单 · 4 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M10-FULL-quiet",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M10-FULL-busy",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M10-FULL-peak",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M10-CONCAT-quiet",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M10-CONCAT-busy",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M10-CONCAT-peak",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · 无订单 · 1 轮 · 1 次工具调用",
+      "cost_usd": 0.0001,
+      "latency_ms": 40
+    },
+    {
+      "id": "M10-SHARDED-quiet",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "over_budget · B · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M10-SHARDED-busy",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "over_budget · B · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M10-SHARDED-peak",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "over_budget · B · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M11-FULL-quiet",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · B · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M11-FULL-busy",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · B · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M11-FULL-peak",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · B · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M11-CONCAT-quiet",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · B · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M11-CONCAT-busy",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · B · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M11-CONCAT-peak",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · B · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M11-SHARDED-quiet",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "missing_equipment · A · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M11-SHARDED-busy",
+      "group": "SHARDED",
+      "passed": true,
+      "detail": "ok · B · 4 轮 · 4 次工具调用",
+      "cost_usd": 0.0012,
+      "latency_ms": 320
+    },
+    {
+      "id": "M11-SHARDED-peak",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "unfinished · 无订单 · 4 轮 · 4 次工具调用",
+      "cost_usd": 0.0012,
+      "latency_ms": 320
+    },
+    {
+      "id": "M12-FULL-quiet",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M12-FULL-busy",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M12-FULL-peak",
+      "group": "FULL",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M12-CONCAT-quiet",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M12-CONCAT-busy",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M12-CONCAT-peak",
+      "group": "CONCAT",
+      "passed": true,
+      "detail": "ok · C · 1 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M12-SHARDED-quiet",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "missing_equipment · B · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M12-SHARDED-busy",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "missing_equipment · B · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    },
+    {
+      "id": "M12-SHARDED-peak",
+      "group": "SHARDED",
+      "passed": false,
+      "detail": "missing_equipment · B · 4 轮 · 2 次工具调用",
+      "cost_usd": 0.0006,
+      "latency_ms": 160
+    }
+  ]
+}

@@ -20,12 +20,19 @@ def showcase():
     return [parse((EXAMPLES / name).read_bytes()) for name in paired + shop]
 
 
+def studies():
+    suites = ("retrieval-top1", "retrieval-top5", "agent-benchmark", "mtbench", "agent-dialogue")
+    return [parse((EXAMPLES / "studies" / suite / name).read_bytes())
+            for suite in suites for name in ("baseline.json", "candidate.json")]
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description="在本机管理和对比评测记录。")
     parser.add_argument("--db", type=Path, default=Path("evaluations.sqlite3"))
     parser.add_argument("--port", type=int, default=8765)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--showcase", action="store_true", help="导入裁判、售后 Agent 与电商导购的 7 份示例")
+    mode.add_argument("--studies", action="store_true", help="载入五组对照实验的十个版本")
     mode.add_argument("--empty", action="store_true", help="空库启动时不加载演示")
     cmds = parser.add_subparsers(dest="cmd")
     check = cmds.add_parser("compare", help="离线对比两份 JSON，执行新增失败门禁")
@@ -50,7 +57,9 @@ def main(argv=None):
         if not 0 <= args.port <= 65535:
             raise Invalid("端口范围为 0 至 65535")
         store = Store(args.db)
-        if args.showcase:
+        if args.studies:
+            store.add(studies())
+        elif args.showcase:
             store.add(showcase())
         elif not args.empty and not store.runs():
             store.add([parse((EXAMPLES / name).read_bytes())

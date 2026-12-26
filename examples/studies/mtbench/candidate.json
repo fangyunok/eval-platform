@@ -1,0 +1,4477 @@
+{
+  "schema_version": 1,
+  "suite": "mtbench",
+  "version": "swap-tie",
+  "cases": [
+    {
+      "id": "q81-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q81-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q81-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q81-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q82-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q82-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q82-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q82-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q82-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q82-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q82-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q82-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q82-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q82-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q82-t2-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q82-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q83-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q83-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q83-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q83-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q83-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q83-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q84-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q84-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q84-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q85-t1-alpaca-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q85-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q85-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q85-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q85-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q85-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q85-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q85-t2-alpaca-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q85-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q85-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q85-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q85-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q85-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q86-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q86-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q86-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q86-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q86-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q86-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q86-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q86-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q87-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q87-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q87-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q87-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q88-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q88-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q88-t1-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q88-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q88-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q88-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q88-t2-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q89-t1-alpaca-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q89-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q89-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q90-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q90-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q90-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q90-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q90-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q90-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q90-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q90-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q90-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q90-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q90-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q90-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q91-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q91-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q91-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q91-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q91-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q91-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q91-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q91-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q91-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q91-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q91-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q92-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q92-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q92-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q92-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q92-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q92-t1-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q92-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q92-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q92-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q92-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q92-t2-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q92-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q92-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q92-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q93-t1-alpaca-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q93-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q93-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q93-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q93-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q93-t2-alpaca-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q93-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q93-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q93-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q94-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q94-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q94-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q94-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q94-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q94-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q95-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q95-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q95-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q95-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q95-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q95-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q95-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q95-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q95-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q96-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q96-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q96-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q96-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q96-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q96-t2-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q97-t1-llama-13b-vs-alpaca-13b",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q97-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q97-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q97-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q97-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q97-t2-llama-13b-vs-alpaca-13b",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q97-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q97-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q97-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q97-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q97-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q97-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q98-t1-alpaca-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q98-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q98-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q98-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q98-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q98-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q98-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q98-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q98-t2-alpaca-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q98-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q98-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q98-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q98-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q98-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q99-t1-alpaca-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q99-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q99-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q99-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q99-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q99-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q99-t2-alpaca-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q99-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q99-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q99-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q99-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q99-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q99-t2-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q100-t1-alpaca-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q100-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q100-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q100-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q100-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q100-t1-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q100-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q100-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q100-t2-alpaca-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q100-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q100-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q100-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q100-t2-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q100-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q101-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q101-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q101-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q101-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q101-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q101-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q101-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q101-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 tie · 换位还原 A · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q101-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q101-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q101-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q101-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q101-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q101-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q102-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q102-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q102-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q102-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q102-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q102-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q103-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q103-t1-llama-13b-vs-alpaca-13b",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q103-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q103-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q103-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q103-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q103-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q103-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q103-t2-llama-13b-vs-alpaca-13b",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q103-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q103-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q103-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q103-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q103-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q104-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q104-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q104-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q104-t1-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q104-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q104-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q104-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 A · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q104-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q104-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q104-t2-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q104-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q104-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q104-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q105-t1-alpaca-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q105-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q105-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q105-t1-llama-13b-vs-alpaca-13b",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q105-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q105-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q105-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q105-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q105-t2-alpaca-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q105-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q105-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q105-t2-llama-13b-vs-alpaca-13b",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q105-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q105-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q105-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q105-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q106-t1-alpaca-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q106-t1-llama-13b-vs-alpaca-13b",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q106-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q106-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q106-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q106-t2-alpaca-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q106-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q106-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q107-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q107-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q107-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q107-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q107-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q107-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q107-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q108-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q108-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q108-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q108-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q108-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q108-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q108-t2-alpaca-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q108-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q108-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q108-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q108-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q109-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q109-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q109-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q109-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q109-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q109-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q109-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q109-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q109-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q109-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q110-t1-alpaca-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q110-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q110-t1-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q110-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q110-t2-alpaca-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q110-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q110-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q110-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q110-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q111-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q111-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q111-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q111-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q111-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q111-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q112-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q112-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q112-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q112-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q112-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q112-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q112-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q112-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q112-t2-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q112-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q113-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q113-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 A · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q113-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q113-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q113-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q113-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q113-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q113-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q113-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q113-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q114-t1-alpaca-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q114-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q114-t2-alpaca-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q114-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q114-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q114-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q114-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q115-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q115-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q115-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q115-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q115-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q115-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q115-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q115-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q115-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q115-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q115-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q116-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q116-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q116-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q116-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q117-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q117-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q117-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q117-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q117-t1-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q117-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q117-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q117-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q117-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q117-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 tie · 换位还原 A · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q117-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q117-t2-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q117-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q117-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q118-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q118-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q118-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q118-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q118-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q118-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q118-t2-llama-13b-vs-alpaca-13b",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q118-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q118-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q119-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q119-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q119-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q119-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q119-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q119-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q119-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q119-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q119-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q120-t1-llama-13b-vs-alpaca-13b",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q120-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q120-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q120-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q120-t2-llama-13b-vs-alpaca-13b",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q120-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q120-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q121-t1-alpaca-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q121-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q121-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q121-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q121-t2-alpaca-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q121-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q121-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q121-t2-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q122-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q122-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q122-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q122-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q122-t2-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q122-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q123-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q123-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q123-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q123-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q123-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q123-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q123-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q123-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q123-t2-llama-13b-vs-alpaca-13b",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q123-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q123-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q123-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 A · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q123-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q123-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q124-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q124-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q124-t1-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q124-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q124-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q124-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q124-t2-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 A · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q124-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q125-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q125-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 A · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q125-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q125-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q125-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q126-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q126-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q126-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q126-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q126-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q127-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q127-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q127-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q127-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q127-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q127-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q127-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q127-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q127-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q127-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q127-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q127-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q128-t1-llama-13b-vs-alpaca-13b",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q128-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q128-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q128-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q128-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q128-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q128-t2-llama-13b-vs-alpaca-13b",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q128-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q128-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q128-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q128-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q128-t2-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q129-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q129-t1-llama-13b-vs-alpaca-13b",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q129-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q129-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q129-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q129-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q129-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q129-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q129-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q129-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q129-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q129-t2-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q130-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q130-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q130-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q130-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q130-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q130-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q130-t2-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q130-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q130-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q131-t1-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q131-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q131-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q131-t2-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q131-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q131-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q132-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q132-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q132-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q132-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q132-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q133-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q133-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q133-t1-llama-13b-vs-alpaca-13b",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q133-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q133-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q133-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q133-t2-alpaca-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q133-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q133-t2-llama-13b-vs-alpaca-13b",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q133-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q133-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 tie · 换位还原 A · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q133-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q133-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q134-t1-alpaca-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q134-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q134-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q134-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q134-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q134-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q134-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q134-t2-alpaca-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q134-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q134-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q134-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 B · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q134-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q134-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q134-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q135-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q135-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q135-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q135-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q135-t2-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q136-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q136-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q136-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q136-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q136-t2-alpaca-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q136-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q136-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q136-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q136-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q136-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q137-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q137-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q137-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 tie · 换位还原 tie · 采用 tie · 换位一致"
+    },
+    {
+      "id": "q137-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q137-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q137-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 tie · 采用 tie · 一次判平"
+    },
+    {
+      "id": "q137-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q137-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q137-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q137-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q137-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q137-t2-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q138-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q138-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q138-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q138-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q138-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q139-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q139-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q139-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q139-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q139-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q139-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q139-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q139-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q139-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q139-t2-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q140-t1-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q140-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q140-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q140-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q140-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q140-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q140-t2-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q140-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q140-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q140-t2-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q140-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q141-t1-alpaca-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q141-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q141-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q141-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q141-t2-alpaca-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q141-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q141-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q141-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q141-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q142-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q142-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q142-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q142-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q142-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q142-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q142-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q142-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q142-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q142-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q142-t2-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q142-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q143-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q143-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q143-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q143-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q143-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q143-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q144-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q144-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q144-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q144-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q144-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q144-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q145-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q145-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q145-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q145-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q145-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q145-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q145-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q146-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q146-t1-llama-13b-vs-alpaca-13b",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q146-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q146-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q146-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q146-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q146-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q146-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q146-t2-llama-13b-vs-alpaca-13b",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q146-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q146-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q146-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q146-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q147-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q147-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q147-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q147-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q147-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q147-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q148-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q148-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q148-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q148-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q148-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q148-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q148-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q148-t2-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q148-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q148-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q148-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q148-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q149-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q149-t1-llama-13b-vs-alpaca-13b",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q149-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q149-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q149-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q149-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q149-t2-llama-13b-vs-alpaca-13b",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q149-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q149-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q149-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q149-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q150-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q150-t1-llama-13b-vs-alpaca-13b",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q150-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q150-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q150-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q150-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q150-t2-llama-13b-vs-alpaca-13b",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q150-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q150-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 A · 采用 tie · 两次都选末位"
+    },
+    {
+      "id": "q150-t2-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q151-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q151-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q151-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q151-t1-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q151-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q151-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q151-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q151-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q151-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q151-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q151-t2-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q151-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q151-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q151-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q152-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q152-t1-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q152-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q152-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q152-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q152-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q152-t2-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q152-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q153-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q153-t1-alpaca-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q153-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q153-t1-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q153-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q153-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q153-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q153-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q153-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q153-t2-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q153-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q153-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 tie · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q153-t2-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q154-t1-alpaca-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q154-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q154-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q154-t2-alpaca-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q154-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q154-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q155-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q155-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q155-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q155-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q155-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q155-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q155-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q155-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q155-t2-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q155-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 B · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q155-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q156-t1-alpaca-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q156-t1-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 tie · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q156-t1-llama-13b-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q156-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q156-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q156-t2-llama-13b-vs-alpaca-13b",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q156-t2-alpaca-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q156-t2-llama-13b-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q156-t2-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q156-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q157-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q157-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q157-t2-alpaca-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q157-t2-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q158-t1-llama-13b-vs-alpaca-13b",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q158-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q158-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q158-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q158-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q158-t2-llama-13b-vs-alpaca-13b",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q158-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q158-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q159-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q159-t1-gpt-3.5-turbo-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q159-t1-gpt-4-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q159-t1-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q159-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q159-t1-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q159-t1-vicuna-13b-v1.2-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 tie · 正序 A · 换位还原 B · 采用 tie · 两次都选首位"
+    },
+    {
+      "id": "q159-t1-llama-13b-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q159-t1-vicuna-13b-v1.2-vs-gpt-4",
+      "group": "turn-1",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q159-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q159-t2-gpt-4-vs-claude-v1",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q159-t2-vicuna-13b-v1.2-vs-claude-v1",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q159-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": false,
+      "detail": "参考 A · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q159-t2-llama-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q159-t2-llama-13b-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q160-t1-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q160-t1-llama-13b-vs-alpaca-13b",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 A · 正序 A · 换位还原 A · 采用 A · 换位一致"
+    },
+    {
+      "id": "q160-t1-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q160-t1-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-1",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q160-t2-alpaca-13b-vs-gpt-3.5-turbo",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q160-t2-gpt-3.5-turbo-vs-gpt-4",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    },
+    {
+      "id": "q160-t2-llama-13b-vs-vicuna-13b-v1.2",
+      "group": "turn-2",
+      "passed": true,
+      "detail": "参考 B · 正序 B · 换位还原 B · 采用 B · 换位一致"
+    }
+  ]
+}

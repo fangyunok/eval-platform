@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eval Platform · 离线实验看板</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<meta name="referrer" content="no-referrer">
+<style>__CSS__</style>
+</head>
+<body>
+<header>
+  <div class="shell">
+    <strong class="brand"><svg width="29" height="29" viewBox="0 0 30 30" aria-hidden="true"><rect fill="#5d4ae7" width="30" height="30" rx="8"/><path d="M7 12v10m8-14v14m8-18v18" stroke="#fff" stroke-width="3.6"/></svg> Eval Platform</strong>
+    <nav><button id="results" aria-pressed="true">版本对比</button><button id="records" aria-pressed="false">数据来源</button></nav>
+    <span class="offline">离线实验看板</span>
+  </div>
+</header>
+<main class="shell">
+  <section id="dashboard">
+    <div class="title">
+      <h1>版本对比</h1>
+      <button id="gate">门禁设置</button><button id="download">导出报告 ↓</button>
+    </div>
+    <div class="controls">
+      <label>数据集<select id="suite"></select></label>
+      <label>基线版本<select id="baseline"></select></label>
+      <button id="swap" aria-label="交换版本" title="交换版本">⇄</button>
+      <label>候选版本<select id="candidate"></select></label>
+    </div>
+    <p id="source"></p>
+    <div id="attribution" hidden>基于 <a href="https://huggingface.co/datasets/lmsys/mt_bench_human_judgments" target="_blank" rel="noopener noreferrer">LMSYS · MT-Bench Human Judgments</a>（<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>）的人工偏好，筛选并与历史裁判记录对齐。</div>
+    <div id="panel" hidden>
+      <div class="overview">
+        <section class="hero">
+          <div class="line"><h2>候选通过率</h2><span id="status"></span></div>
+          <div class="numbers">
+            <div><strong id="rate"></strong><span id="diff"></span><p id="reference"></p></div>
+            <svg viewBox="0 0 100 100" class="ring" aria-hidden="true">
+              <circle cx="50" cy="50" r="41" stroke="#51496e" />
+              <circle cx="50" cy="50" r="41" stroke="#b3a7ff" pathLength="100" id="arc" transform="rotate(-90 50 50)" />
+              <text x="50" y="55" text-anchor="middle" id="fraction"></text>
+            </svg>
+          </div>
+          <div class="line gate-line"><span id="reason"></span><button id="inspect">查看回退 ›</button></div>
+        </section>
+        <section class="card">
+          <div class="line"><h2>分组通过率</h2><div class="legend"><span>基线</span><span>候选</span></div></div>
+          <div id="groups"></div>
+        </section>
+      </div>
+      <p id="usage" hidden></p>
+      <section class="card detail">
+        <div class="line filters">
+          <h2>逐例复核</h2>
+          <select id="group" aria-label="选择分组"></select>
+          <input type="search" id="search" placeholder="搜索用例或判分依据" aria-label="搜索用例或判分依据">
+        </div>
+        <div id="tabs" class="line"></div>
+        <div class="row heading"><span>用例 ID</span><span>分组</span><span>基线</span><span>候选</span><span>变化</span><span></span></div>
+        <div id="cases"></div>
+        <button id="more">继续显示 50 条</button>
+      </section>
+    </div>
+  </section>
+  <section id="library" hidden>
+    <h1>数据来源</h1>
+    <p>五组固定实验均以相同用例 ID 配对。点击各组的「对比版本」可切换实验，展开一行查看判分依据。百分比的差值用百分点（pp）表示。门禁只影响当前看板和导出报告。</p>
+    <div id="sets"></div>
+    <p>本页保留配对和判分结果，省略原始对话。MT-Bench 人工偏好源于 <a href="https://huggingface.co/datasets/lmsys/mt_bench_human_judgments" target="_blank" rel="noopener noreferrer">LMSYS · MT-Bench Human Judgments</a>（<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>），经筛选、配对及标签转换。检索名次来自 <a href="https://github.com/fangyunok/retrieval-eval-lab" target="_blank" rel="noopener noreferrer">Retrieval Eval Lab</a>，两项截止名次共享相同查询。</p>
+    <details><summary>检索数据授权</summary><pre>__LICENSE__</pre></details>
+  </section>
+</main>
+<dialog id="gateForm">
+  <form method="dialog">
+    <h2>门禁设置</h2>
+    <p>满足两项条件才能通过。阈值只在当前页面生效。</p>
+    <label>最多允许回退的用例数<input id="max" type="number" min="0" max="5000" value="0" required></label>
+    <label>候选最低通过率（%）<input id="min" type="number" min="0" max="100" step="any" value="0" required></label>
+    <footer><button formnovalidate value="cancel">取消</button><button value="save" class="primary">应用门禁</button></footer>
+  </form>
+</dialog>
+<script type="application/json" id="data">__DATA__</script>
+<script>__JS__</script>
+</body>
+</html>

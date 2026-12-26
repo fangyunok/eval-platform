@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "suite": "retrieval-top5",
+  "version": "hybrid-rerank",
+  "cases": [
+    {
+      "id": "rq-001",
+      "group": "en-US",
+      "passed": true,
+      "detail": "use my scene as a webcam inside another program · 第 1 名 · Hit@5"
+    },
+    {
+      "id": "rq-002",
+      "group": "zh-CN",
+      "passed": true,
+      "detail": "把画面当成摄像头给会议软件用 · 第 1 名 · Hit@5"
+    },
+    {
+      "id": "rq-003",
+      "group": "en-US",
+      "passed": true,
+      "detail": "balance desktop sound against the microphone · 第 5 名 · Hit@5"
+    },
+    {
+      "id": "rq-004",
+      "group": "zh-CN",
+      "passed": true,
+      "detail": "调整系统声音和人声的音量比例 · 第 1 名 · Hit@5"
+    },
+    {
+      "id": "rq-005",
+      "group": "en-US",
+      "passed": true,
+      "detail": "record fullscreen gameplay without slowdown · 第 1 名 · Hit@5"
+    },
+    {
+      "id": "rq-006",
+      "group": "zh-CN",
+      "passed": true,
+      "detail": "低开销录制全屏游戏画面 · 第 1 名 · Hit@5"
+    },
+    {
+      "id": "rq-007",
+      "group": "en-US",
+      "passed": true,
+      "detail": "put a web page on screen as a layer · 第 1 名 · Hit@5"
+    },
+    {
+      "id": "rq-008",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "把网页当成一个画面图层显示 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-009",
+      "group": "en-US",
+      "passed": false,
+      "detail": "place a logo picture into the scene · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-010",
+      "group": "zh-CN",
+      "passed": true,
+      "detail": "在画面里放一张 logo 图片 · 第 1 名 · Hit@5"
+    },
+    {
+      "id": "rq-011",
+      "group": "en-US",
+      "passed": false,
+      "detail": "fill the background with one flat colour · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-012",
+      "group": "zh-CN",
+      "passed": true,
+      "detail": "用纯色填满背景 · 第 1 名 · Hit@5"
+    },
+    {
+      "id": "rq-013",
+      "group": "en-US",
+      "passed": true,
+      "detail": "quiet down loud peaks in the microphone · 第 1 名 · Hit@5"
+    },
+    {
+      "id": "rq-014",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "自动压低麦克风里过高的音量 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-015",
+      "group": "en-US",
+      "passed": false,
+      "detail": "never let the volume go above a ceiling · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-016",
+      "group": "zh-CN",
+      "passed": true,
+      "detail": "给音量设一个上限防止爆音 · 第 1 名 · Hit@5"
+    },
+    {
+      "id": "rq-017",
+      "group": "en-US",
+      "passed": false,
+      "detail": "make a faint microphone louder · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-018",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "放大很轻的麦克风声音 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-019",
+      "group": "en-US",
+      "passed": true,
+      "detail": "let the graphics card do the video encoding · 第 5 名 · Hit@5"
+    },
+    {
+      "id": "rq-020",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "用显卡来做视频编码 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-021",
+      "group": "en-US",
+      "passed": true,
+      "detail": "a recording format that survives a crash · 第 4 名 · Hit@5"
+    },
+    {
+      "id": "rq-022",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "录制中断也不会损坏的文件格式 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-023",
+      "group": "en-US",
+      "passed": false,
+      "detail": "begin and end recording with a key combination · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-024",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "用快捷键开始和结束录制 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-025",
+      "group": "en-US",
+      "passed": true,
+      "detail": "grant screen access on a Mac · 第 2 名 · Hit@5"
+    },
+    {
+      "id": "rq-026",
+      "group": "zh-CN",
+      "passed": true,
+      "detail": "在苹果电脑上授权屏幕录制权限 · 第 3 名 · Hit@5"
+    },
+    {
+      "id": "rq-027",
+      "group": "en-US",
+      "passed": false,
+      "detail": "start the program with command line options · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-028",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "用命令行参数启动程序 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-029",
+      "group": "en-US",
+      "passed": false,
+      "detail": "make a layer glide across the canvas · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-030",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "让素材在画布上平移移动 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-031",
+      "group": "en-US",
+      "passed": false,
+      "detail": "hide part of a layer using a picture · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-032",
+      "group": "zh-CN",
+      "passed": true,
+      "detail": "用一张图片遮住图层的部分区域 · 第 1 名 · Hit@5"
+    },
+    {
+      "id": "rq-033",
+      "group": "en-US",
+      "passed": false,
+      "detail": "the shape of the output canvas · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-034",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "输出画布的长宽比例 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-035",
+      "group": "en-US",
+      "passed": true,
+      "detail": "mute background hiss when nobody talks · 第 1 名 · Hit@5"
+    },
+    {
+      "id": "rq-036",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "没人说话时自动静音背景杂音 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-037",
+      "group": "en-US",
+      "passed": true,
+      "detail": "remove room noise from speech · 第 3 名 · Hit@5"
+    },
+    {
+      "id": "rq-038",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "去掉人声里的环境噪声 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-039",
+      "group": "en-US",
+      "passed": false,
+      "detail": "write a title on the stream · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-040",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "在画面上打字幕文字 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-041",
+      "group": "en-US",
+      "passed": false,
+      "detail": "grab just one application window · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-042",
+      "group": "zh-CN",
+      "passed": true,
+      "detail": "只抓取某一个应用程序窗口 · 第 2 名 · Hit@5"
+    },
+    {
+      "id": "rq-043",
+      "group": "en-US",
+      "passed": false,
+      "detail": "grab the whole monitor · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-044",
+      "group": "zh-CN",
+      "passed": true,
+      "detail": "抓取整个显示器的画面 · 第 3 名 · Hit@5"
+    },
+    {
+      "id": "rq-045",
+      "group": "en-US",
+      "passed": false,
+      "detail": "what hardware the program needs to run · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-046",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "运行这个软件需要什么配置 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-047",
+      "group": "en-US",
+      "passed": false,
+      "detail": "convert a finished recording to another format · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-048",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "把录好的文件转成别的格式 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-049",
+      "group": "en-US",
+      "passed": true,
+      "detail": "animate a logo wipe between scenes · 第 5 名 · Hit@5"
+    },
+    {
+      "id": "rq-050",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "场景切换时的动画特效 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-051",
+      "group": "en-US",
+      "passed": true,
+      "detail": "let someone else control the scene from a phone · 第 1 名 · Hit@5"
+    },
+    {
+      "id": "rq-052",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "让人用手机远程控制场景 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-053",
+      "group": "en-US",
+      "passed": true,
+      "detail": "keep separate settings for different shows · 第 4 名 · Hit@5"
+    },
+    {
+      "id": "rq-054",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "为不同的节目保存不同的设置 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-055",
+      "group": "en-US",
+      "passed": true,
+      "detail": "switch between whole sets of scenes · 第 1 名 · Hit@5"
+    },
+    {
+      "id": "rq-056",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "在多套场景组合之间切换 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-057",
+      "group": "en-US",
+      "passed": true,
+      "detail": "use more than two audio channels · 第 1 名 · Hit@5"
+    },
+    {
+      "id": "rq-058",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "使用超过两个声道的音频 · 前 5 未命中 · Hit@5"
+    },
+    {
+      "id": "rq-059",
+      "group": "en-US",
+      "passed": true,
+      "detail": "pick a quality preset for recordings · 第 1 名 · Hit@5"
+    },
+    {
+      "id": "rq-060",
+      "group": "zh-CN",
+      "passed": false,
+      "detail": "选择录制的画质预设 · 前 5 未命中 · Hit@5"
+    }
+  ]
+}

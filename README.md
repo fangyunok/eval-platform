@@ -8,6 +8,21 @@
 
 ![本地工作台展示基线与候选版本的通过率、分组变化和单条失败详情](docs/compare.png)
 
+## 从论文到五组可复查的实验
+
+[下载单文件离线看板](https://github.com/fangyunok/eval-platform/raw/refs/heads/main/reports/explorer.html) · [ICLR 2026 杰出论文精读](docs/iclr-2026.md) · [五组数据与许可](examples/studies) · [看板源码](standalone)
+
+打开 HTML 即可切换数据集、比较两个版本、复核回退、调整门槛并导出报告。也可以用下面的命令将十个版本导入本地工作台。
+
+```shell
+python -m eval_platform --studies --db studies.sqlite3
+```
+
+- **多轮预订**　同样的需求一次说完和分轮给出，结果为何从 35/36 降到 19/36？在 `agent-dialogue` 按 SHARDED 分组检查提前预订的失败。
+- **售后工具**　`agent-benchmark` 要求三种模拟条件都成功。候选修复 7 个任务，仍有一个任务没有处理用户临时改地址。
+- **裁判校准**　`mtbench` 对齐 745 组人工多数偏好与历史 GPT-4 判分。总体多判对 11 组，但有 27 组从对变错。
+- **检索**　`retrieval-top1` 和 `retrieval-top5` 共享 60 次查询。`rq-042` 从第一降到第二，在两个指标下结论不同。
+
 ## 三分钟复现
 
 在仓库根目录运行。只需 Python 3.11+，不安装第三方包，不连接模型服务。
