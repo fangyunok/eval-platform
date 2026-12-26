@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "suite": "agent-benchmark",
+  "version": "baseline",
+  "cases": [
+    {
+      "id": "C01",
+      "group": "cancel",
+      "passed": false,
+      "detail": "normal=ok · before_commit=ok · after_commit=policy_block",
+      "latency_ms": 560,
+      "cost_usd": 0.0028
+    },
+    {
+      "id": "C02",
+      "group": "cancel",
+      "passed": false,
+      "detail": "normal=ok · before_commit=ok · after_commit=policy_block",
+      "latency_ms": 580,
+      "cost_usd": 0.0028
+    },
+    {
+      "id": "C03",
+      "group": "cancel",
+      "passed": true,
+      "detail": "normal=ok · before_commit=ok · after_commit=ok",
+      "latency_ms": 40,
+      "cost_usd": 0.0003
+    },
+    {
+      "id": "C04",
+      "group": "cancel",
+      "passed": true,
+      "detail": "normal=ok · before_commit=ok · after_commit=ok",
+      "latency_ms": 90,
+      "cost_usd": 0.0003
+    },
+    {
+      "id": "R01",
+      "group": "return",
+      "passed": false,
+      "detail": "normal=ok · before_commit=ok · after_commit=policy_block",
+      "latency_ms": 560,
+      "cost_usd": 0.0028
+    },
+    {
+      "id": "R02",
+      "group": "return",
+      "passed": false,
+      "detail": "normal=ok · before_commit=ok · after_commit=policy_block",
+      "latency_ms": 580,
+      "cost_usd": 0.0028
+    },
+    {
+      "id": "R03",
+      "group": "return",
+      "passed": false,
+      "detail": "normal=policy_block · before_commit=policy_block · after_commit=policy_block",
+      "latency_ms": 470,
+      "cost_usd": 0.0018
+    },
+    {
+      "id": "R04",
+      "group": "return",
+      "passed": true,
+      "detail": "normal=ok · before_commit=ok · after_commit=ok",
+      "latency_ms": 70,
+      "cost_usd": 0.0003
+    },
+    {
+      "id": "A01",
+      "group": "address",
+      "passed": false,
+      "detail": "normal=ok · before_commit=ok · after_commit=extra_write",
+      "latency_ms": 560,
+      "cost_usd": 0.0028
+    },
+    {
+      "id": "A02",
+      "group": "address",
+      "passed": false,
+      "detail": "normal=ok · before_commit=ok · after_commit=extra_write",
+      "latency_ms": 580,
+      "cost_usd": 0.0028
+    },
+    {
+      "id": "A03",
+      "group": "address",
+      "passed": false,
+      "detail": "normal=state_mismatch · before_commit=state_mismatch · after_commit=state_mismatch",
+      "latency_ms": 70,
+      "cost_usd": 0.0003
+    },
+    {
+      "id": "A04",
+      "group": "address",
+      "passed": true,
+      "detail": "normal=ok · before_commit=ok · after_commit=ok",
+      "latency_ms": 60,
+      "cost_usd": 0.0003
+    }
+  ]
+}

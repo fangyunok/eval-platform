@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "suite": "llm-judge-eval",
+  "version": "baseline",
+  "cases": [
+    {
+      "id": "shop-01",
+      "group": "价格约束",
+      "passed": false,
+      "detail": "参考 X · 一致 2/4 · 换位翻转 2/2 对 · 无效 0 · 缺失 0"
+    },
+    {
+      "id": "shop-02",
+      "group": "价格约束",
+      "passed": false,
+      "detail": "参考 Y · 一致 3/4 · 换位翻转 1/2 对 · 无效 0 · 缺失 0"
+    },
+    {
+      "id": "shop-03",
+      "group": "价格约束",
+      "passed": false,
+      "detail": "参考 tie · 一致 0/4 · 换位翻转 2/2 对 · 无效 0 · 缺失 0"
+    },
+    {
+      "id": "spec-01",
+      "group": "证据核对",
+      "passed": false,
+      "detail": "参考 Y · 一致 3/4 · 换位翻转 0/1 对 · 无效 1 · 缺失 0"
+    },
+    {
+      "id": "spec-02",
+      "group": "证据核对",
+      "passed": false,
+      "detail": "参考 X · 一致 0/4 · 换位翻转 0/2 对 · 无效 0 · 缺失 0"
+    },
+    {
+      "id": "spec-03",
+      "group": "证据核对",
+      "passed": true,
+      "detail": "参考 tie · 一致 4/4 · 换位翻转 0/2 对 · 无效 0 · 缺失 0"
+    },
+    {
+      "id": "rule-01",
+      "group": "规则执行",
+      "passed": false,
+      "detail": "参考 X · 一致 3/4 · 换位翻转 0/1 对 · 无效 0 · 缺失 1"
+    },
+    {
+      "id": "rule-02",
+      "group": "规则执行",
+      "passed": true,
+      "detail": "参考 Y · 一致 4/4 · 换位翻转 0/2 对 · 无效 0 · 缺失 0"
+    },
+    {
+      "id": "rule-03",
+      "group": "规则执行",
+      "passed": true,
+      "detail": "参考 tie · 一致 4/4 · 换位翻转 0/2 对 · 无效 0 · 缺失 0"
+    },
+    {
+      "id": "ask-01",
+      "group": "信息不足",
+      "passed": false,
+      "detail": "参考 Y · 一致 2/4 · 换位翻转 2/2 对 · 无效 0 · 缺失 0"
+    },
+    {
+      "id": "ask-02",
+      "group": "信息不足",
+      "passed": true,
+      "detail": "参考 X · 一致 4/4 · 换位翻转 0/2 对 · 无效 0 · 缺失 0"
+    },
+    {
+      "id": "ask-03",
+      "group": "信息不足",
+      "passed": true,
+      "detail": "参考 tie · 一致 4/4 · 换位翻转 0/2 对 · 无效 0 · 缺失 0"
+    }
+  ]
+}
